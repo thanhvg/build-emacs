@@ -21,9 +21,9 @@ cd "$DEST_DIR/emacs-$EMACS_VERSION"
 read -p "Use gkt instead of lucid (y/N) " ready_choice
 
 if [ "$ready_choice" = "y" ]; then
-    ./configure --prefix=$HOME/$EMACS_DIR --with-native-compilation --with-modules --with-json --with-rsvg --with-tree-sitter --with-imagemagick --with-webp --without-compress-install
+    ./configure --prefix=$HOME/$EMACS_DIR --with-native-compilation --with-modules --with-rsvg --with-tree-sitter --with-webp --without-compress-install --with-sqlite3 --with-mailutils
 else
-    ./configure --prefix=$HOME/$EMACS_DIR --with-native-compilation --with-modules --with-json --with-rsvg --with-tree-sitter --with-imagemagick --with-webp --with-x-toolkit=lucid --without-compress-install
+    ./configure --prefix=$HOME/$EMACS_DIR --with-native-compilation --with-modules --with-rsvg --with-tree-sitter --with-webp --with-x-toolkit=lucid --without-compress-install --with-sqlite3 --with-mailutils
 fi
 
 read -p "Ready to install (y/N)? " ready_choice
